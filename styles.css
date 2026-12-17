@@ -2034,7 +2034,7 @@ p.kicker { margin-top: 0; }
 /* ---------- Donate is always the coral red: header, footer, closing band ---------- */
 .nav-donate, .footer-donate, .btn-outline-white.btn-donate { background: var(--coral); border-color: var(--coral) !important; color: #ffffff !important; }
 .nav-donate:hover, .footer-donate:hover, .btn-outline-white.btn-donate:hover { background: var(--teal); border-color: var(--teal) !important; color: #ffffff !important; }
-@media (max-width: 900px) { .site-nav a.nav-donate { border-radius: 0; text-align: left; } }
+@media (max-width: 900px) { .site-nav a.nav-donate { border-radius: 0; text-align: center; } }
 
 /* Hero: the Donate button sits apart from the text, at the same size as the buttons beside it */
 .hero .hero-buttons .button.give { padding: 11px 26px; font-size: 0.9rem; }
